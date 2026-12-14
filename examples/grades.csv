@@ -1,0 +1,29 @@
+student_id,student_name,assignment_id,assignment_name,category,max_points,points,percent
+s01,Alice,hw1,Homework 1,Homework,10,8,80
+s01,Alice,hw2,Homework 2,Homework,10,9,90
+s01,Alice,hw3,Homework 3,Homework,10,5,50
+s01,Alice,q1,Quiz 1,Quizzes,20,18,90
+s01,Alice,q2,Quiz 2,Quizzes,20,16,80
+s01,Alice,midterm,Midterm,Exams,100,88,88
+s01,Alice,final,Final Exam,Exams,100,92,92
+s02,Bob,hw1,Homework 1,Homework,10,10,100
+s02,Bob,hw2,Homework 2,Homework,10,10,100
+s02,Bob,hw3,Homework 3,Homework,10,9,90
+s02,Bob,q1,Quiz 1,Quizzes,20,20,100
+s02,Bob,q2,Quiz 2,Quizzes,20,19,95
+s02,Bob,midterm,Midterm,Exams,100,95,95
+s02,Bob,final,Final Exam,Exams,100,97,97
+s03,Citra,hw1,Homework 1,Homework,10,6,60
+s03,Citra,hw2,Homework 2,Homework,10,7,70
+s03,Citra,hw3,Homework 3,Homework,10,,
+s03,Citra,q1,Quiz 1,Quizzes,20,12,60
+s03,Citra,q2,Quiz 2,Quizzes,20,14,70
+s03,Citra,midterm,Midterm,Exams,100,65,65
+s03,Citra,final,Final Exam,Exams,100,,
+s04,Dimas,hw1,Homework 1,Homework,10,4,40
+s04,Dimas,hw2,Homework 2,Homework,10,5,50
+s04,Dimas,hw3,Homework 3,Homework,10,6,60
+s04,Dimas,q1,Quiz 1,Quizzes,20,10,50
+s04,Dimas,q2,Quiz 2,Quizzes,20,8,40
+s04,Dimas,midterm,Midterm,Exams,100,55,55
+s04,Dimas,final,Final Exam,Exams,100,48,48

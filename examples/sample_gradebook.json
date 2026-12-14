@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "Homework",
+      "weight": 30.0,
+      "drop_lowest": 1
+    },
+    {
+      "name": "Quizzes",
+      "weight": 20.0,
+      "drop_lowest": 0
+    },
+    {
+      "name": "Exams",
+      "weight": 50.0,
+      "drop_lowest": 0
+    }
+  ],
+  "letter_scale": [
+    {
+      "letter": "A",
+      "min": 90.0
+    },
+    {
+      "letter": "B",
+      "min": 80.0
+    },
+    {
+      "letter": "C",
+      "min": 70.0
+    },
+    {
+      "letter": "D",
+      "min": 60.0
+    },
+    {
+      "letter": "F",
+      "min": 0.0
+    }
+  ],
+  "students": [
+    {
+      "id": "s01",
+      "name": "Alice"
+    },
+    {
+      "id": "s02",
+      "name": "Bob"
+    },
+    {
+      "id": "s03",
+      "name": "Citra"
+    },
+    {
+      "id": "s04",
+      "name": "Dimas"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "hw1",
+      "name": "Homework 1",
+      "category": "Homework",
+      "max_points": 10.0
+    },
+    {
+      "id": "hw2",
+      "name": "Homework 2",
+      "category": "Homework",
+      "max_points": 10.0
+    },
+    {
+      "id": "hw3",
+      "name": "Homework 3",
+      "category": "Homework",
+      "max_points": 10.0
+    },
+    {
+      "id": "q1",
+      "name": "Quiz 1",
+      "category": "Quizzes",
+      "max_points": 20.0
+    },
+    {
+      "id": "q2",
+      "name": "Quiz 2",
+      "category": "Quizzes",
+      "max_points": 20.0
+    },
+    {
+      "id": "midterm",
+      "name": "Midterm",
+      "category": "Exams",
+      "max_points": 100.0
+    },
+    {
+      "id": "final",
+      "name": "Final Exam",
+      "category": "Exams",
+      "max_points": 100.0
+    }
+  ],
+  "grades": {
+    "s01": {
+      "hw1": 8.0,
+      "hw2": 9.0,
+      "hw3": 5.0,
+      "q1": 18.0,
+      "q2": 16.0,
+      "midterm": 88.0,
+      "final": 92.0
+    },
+    "s02": {
+      "hw1": 10.0,
+      "hw2": 10.0,
+      "hw3": 9.0,
+      "q1": 20.0,
+      "q2": 19.0,
+      "midterm": 95.0,
+      "final": 97.0
+    },
+    "s03": {
+      "hw1": 6.0,
+      "hw2": 7.0,
+      "q1": 12.0,
+      "q2": 14.0,
+      "midterm": 65.0
+    },
+    "s04": {
+      "hw1": 4.0,
+      "hw2": 5.0,
+      "hw3": 6.0,
+      "q1": 10.0,
+      "q2": 8.0,
+      "midterm": 55.0,
+      "final": 48.0
+    }
+  }
+}
